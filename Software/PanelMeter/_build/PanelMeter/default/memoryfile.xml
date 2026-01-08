@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <executable name="default.elf">
+    <memory name="program">
+      <units>bytes</units>
+      <length>1048576</length>
+      <used>85679</used>
+      <free>962897</free>
+    </memory>
+    <memory name="data">
+      <units>bytes</units>
+      <length>262144</length>
+      <used>27099</used>
+      <free>235045</free>
+    </memory>
+  </executable>
+</project>

@@ -1,0 +1,88 @@
+VERSION
+9
+
+COMMSETTINGS
+0
+COM3
+COM2
+9600
+2
+0
+4
+0
+0
+
+COMMDISPLAY
+0
+
+VERSATAP
+0
+
+CHANNELALIAS
+
+
+
+SEND
+0
+Write Reference (240V)
+01 10 00 1A 00 02 04 43 70 00 00
+0
+5
+CHECKSUM CRC-MODBUS L # MODBUS RTU checksum. Lower Byte first ('Little Endian')
+
+SEND
+1
+Execute Calibration R Volt
+01 06 00 1C 00 01 89 CE
+0
+5
+CHECKSUM CRC-MODBUS L # MODBUS RTU checksum. Lower Byte first ('Little Endian')
+
+SEND
+2
+Execute Calibration Y Volt
+01 06 00 1C 00 03 08 0F
+0
+5
+CHECKSUM CRC-MODBUS L # MODBUS RTU checksum. Lower Byte first ('Little Endian')
+
+SEND
+3
+Execute Calibration B Volt
+01 06 00 1C 00 05 88 0D
+0
+5
+CHECKSUM CRC-MODBUS L # MODBUS RTU checksum. Lower Byte first ('Little Endian')
+
+SEND
+4
+Write Reference (10A)
+01 10 00 1A 00 02 04 41 20 00 00
+0
+5
+CHECKSUM CRC-MODBUS L # MODBUS RTU checksum. Lower Byte first ('Little Endian')
+
+SEND
+5
+Execute Calibration R Current
+01 06 00 1C 00 02 C9 CF
+0
+5
+CHECKSUM CRC-MODBUS L # MODBUS RTU checksum. Lower Byte first ('Little Endian')
+
+SEND
+6
+Execute Calibration Y Current
+01 06 00 1C 00 04 49 0E
+0
+5
+CHECKSUM CRC-MODBUS L # MODBUS RTU checksum. Lower Byte first ('Little Endian')
+
+SEND
+7
+Execute Calibration B Current
+01 06 00 1C 00 06 C8 0C
+0
+5
+CHECKSUM CRC-MODBUS L # MODBUS RTU checksum. Lower Byte first ('Little Endian')
+

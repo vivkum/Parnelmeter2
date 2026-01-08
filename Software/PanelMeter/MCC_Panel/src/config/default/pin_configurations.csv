@@ -1,0 +1,71 @@
+Pin Number,Pin ID,Custom Name,Function,Mode, Direction,Latch,Pull Up,Pull Down,Open Drain,Slew Rate Control
+1,PA00,ZXR_INT,EIC_EXTINT14,Digital,In,n/a,No,No,No,FAST
+2,PA01,ZXY_INT,EIC_EXTINT1,Digital,In,n/a,No,No,No,FAST
+3,PA02,,Available,,,,,,No,FAST
+4,PA03,,Available,,,,,,No,FAST
+8,PA13,,SERCOM5_PAD0,Digital,High Impedance,n/a,No,No,No,FAST
+9,PA14,,SERCOM5_PAD1,Digital,High Impedance,n/a,No,No,No,FAST
+10,PA15,,Available,,,,,,No,FAST
+11,PA16,,Available,,,,,,No,FAST
+12,PA17,ZXB_IN,GPIO,Digital,In,n/a,No,No,No,FAST
+13,PA04,ELC_VINP0,ADC_VINP0,Analog,High Impedance,n/a,,,No,FAST
+14,PA05,ELC_VINP1,ADC_VINM0/VINP1,Analog,High Impedance,n/a,,,No,FAST
+15,PA06,,Available,,,,,,No,FAST
+16,PA07,,SERCOM6_PAD0,Digital,High Impedance,n/a,No,No,No,FAST
+17,PA08,,SERCOM6_PAD1,Digital,High Impedance,n/a,No,No,No,FAST
+18,PA18,,Available,,,,,,No,FAST
+22,PA09,CS_DATAFLASH,GPIO,Digital,Out,Low,,,No,FAST
+23,PA10,,SERCOM6_PAD3,Digital,High Impedance,n/a,No,No,No,FAST
+24,PA11,,PTC_DRV2,Digital,High Impedance,n/a,No,No,No,FAST
+25,PA12,,PTC_DRV3,Digital,High Impedance,n/a,No,No,No,FAST
+26,PB00,,PTC_DRV4,Digital,High Impedance,n/a,No,No,No,FAST
+27,PB01,,PTC_DRV5,Digital,High Impedance,n/a,No,No,No,FAST
+28,PB11,,Available,,,,,,No,FAST
+29,PB12,,Available,,,,,,No,FAST
+31,PB02,,Available,,,,,,No,FAST
+32,PB03,,Available,,,,,,No,FAST
+36,PB04,,SERCOM4_PAD0,Digital,High Impedance,n/a,No,No,No,FAST
+37,PB05,,SERCOM4_PAD1,Digital,High Impedance,n/a,No,No,No,FAST
+38,PB13,,SERCOM4_PAD2,Digital,High Impedance,n/a,No,No,No,FAST
+39,PB06,,Available,,,,,,No,FAST
+40,PB14,CS_ATM90E36,GPIO,Digital,Out,Low,,,No,FAST
+41,PB15,TFT_BKL,GPIO,Digital,Out,Low,,,No,FAST
+45,PB16,,SERCOM3_PAD0,Digital,High Impedance,n/a,No,No,No,FAST
+46,PB17,,SERCOM3_PAD1,Digital,High Impedance,n/a,No,No,No,FAST
+47,PB07,,Available,,,,,,No,FAST
+48,PB08,LED,GPIO,Digital,Out,Low,,,No,FAST
+49,PB09,MTR_PM1,GPIO,Digital,Out,Low,,,No,FAST
+50,PB10,MTR_PM0,GPIO,Digital,Out,Low,,,No,FAST
+51,PC00,,Available,,,,,,No,FAST
+52,PC01,,Available,,,,,,No,FAST
+53,PC02,,Available,,,,,,No,FAST
+54,PC03,,Available,,,,,,No,FAST
+55,PC04,,Available,,,,,,No,FAST
+58,PC14,,PTC_DRV26,Digital,High Impedance,n/a,No,No,No,FAST
+59,PC05,,PTC_DRV15,Digital,High Impedance,n/a,No,No,No,FAST
+60,PC06,,Available,,,,,,No,FAST
+61,PC07,,Available,,,,,,No,FAST
+63,PC09,,Available,,,,,,No,FAST
+64,PC15,,Available,,,,,,No,FAST
+65,PC16,MTR_WAROUT,EIC_EXTINT0,Digital,High Impedance,n/a,No,No,No,FAST
+66,PC17,MTR_IRQ1,GPIO,Digital,In,n/a,No,No,No,FAST
+67,PC18,MTR_IRQ2,EIC_EXTINT2,Digital,High Impedance,n/a,No,No,No,FAST
+68,PC10,,Available,,,,,,No,FAST
+71,PC11,,Available,,,,,,No,FAST
+72,PC12,,Available,,,,,,No,FAST
+73,PC13,,Available,,,,,,No,FAST
+74,PC19,,Available,,,,,,No,FAST
+75,PC20,WP_EEPROM,GPIO,Digital,Out,Low,,,No,FAST
+86,PD00,RELAY5,GPIO,Digital,Out,Low,,,No,FAST
+87,PD01,RELAY4,GPIO,Digital,Out,Low,,,No,FAST
+88,PD02,RELAY3,GPIO,Digital,Out,Low,,,No,FAST
+89,PD03,,Available,,,,,,No,FAST
+90,PD04,,Available,,,,,,No,FAST
+91,PD12,RELAY2,GPIO,Digital,Out,Low,,,No,FAST
+92,PD05,RELAY1,GPIO,Digital,In/Out,Low,,,No,FAST
+93,PD06,,SERCOM0_PAD0,Digital,High Impedance,n/a,No,No,No,FAST
+94,PD07,,SERCOM0_PAD1,Digital,High Impedance,n/a,No,No,No,FAST
+97,PD08,,SERCOM1_PAD0,Digital,High Impedance,n/a,No,No,No,FAST
+98,PD09,,SERCOM1_PAD1,Digital,High Impedance,n/a,No,No,No,FAST
+99,PD10,RS485_DE,GPIO,Digital,Out,Low,,,No,FAST
+100,PD11,,Available,,,,,,No,FAST

@@ -1,0 +1,5 @@
+C:/work2/asdaq_git/PanelMetermplab/PanalMeter_VS/Software/PanelMeter/_build/PanelMeter/default/CMakeFiles/PanelMeter_default_default_XC32_compile.dir
+C:/work2/asdaq_git/PanelMetermplab/PanalMeter_VS/Software/PanelMeter/_build/PanelMeter/default/CMakeFiles/PanelMeter_default_image_iraoFnaU.dir
+C:/work2/asdaq_git/PanelMetermplab/PanalMeter_VS/Software/PanelMeter/_build/PanelMeter/default/CMakeFiles/PanelMeter_default_Bin2Hex.dir
+C:/work2/asdaq_git/PanelMetermplab/PanalMeter_VS/Software/PanelMeter/_build/PanelMeter/default/CMakeFiles/edit_cache.dir
+C:/work2/asdaq_git/PanelMetermplab/PanalMeter_VS/Software/PanelMeter/_build/PanelMeter/default/CMakeFiles/rebuild_cache.dir
